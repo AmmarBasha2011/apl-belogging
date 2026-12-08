@@ -1,0 +1,20 @@
+{
+  "name": "belogging",
+  "package": "belogging",
+  "version": "1.0.0",
+  "title": "مكتبة belogging — مكتبة belogging للغة APL للغة APL",
+  "description": "مكتبة belogging للغة APL. كلمات عربية للغة APL تلف حزمة belogging.",
+  "entry": "belogging_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "belogging"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "belogging"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-belogging"
+}
