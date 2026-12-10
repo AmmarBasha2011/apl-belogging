@@ -3,7 +3,7 @@
  "package": "belogging",
  "version": "1.0.0",
  "title": "مكتبة belogging للغة APL",
- "description": "مكتبة belogging للغة APL. كلمات عربية للغة APL تلف حزمة belogging.",
+ "description": "إعداد تسجيل منظم للتطبيقات بأسماء عربية: تحميل الإعدادات، وترشيح السجلات المكررة.",
  "entry": "belogging_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
